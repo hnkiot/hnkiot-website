@@ -9,6 +9,7 @@ const Works = lazy(() => import('./sections/Works'))
 const Capabilities = lazy(() => import('./sections/Capabilities'))
 const About = lazy(() => import('./sections/About'))
 const Highlight = lazy(() => import('./sections/Highlight'))
+const Projects = lazy(() => import('./sections/Projects'))
 const Contact = lazy(() => import('./sections/Contact')) // three.js shader, heaviest chunk
 const ServiceDetail = lazy(() => import('./pages/ServiceDetail'))
 
@@ -88,6 +89,9 @@ export default function App() {
           </Suspense>
           <Suspense fallback={<LightFallback />}>
             <Highlight />
+          </Suspense>
+          <Suspense fallback={<LightFallback />}>
+            <Projects />
           </Suspense>
           <Suspense fallback={<DarkFallback />}>
             <Contact presetService={presetService} onConsumePreset={consumePreset} />
