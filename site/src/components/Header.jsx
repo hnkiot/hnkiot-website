@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import WhatsAppIcon from './WhatsAppIcon'
 
-const navItems = ['Services', 'Why HNK', 'Contact']
-const sectionIds = ['#works', '#capabilities', '#contact']
+const navItems = ['Services', 'Why HNK', 'Projects', 'Contact']
+const sectionIds = ['#works', '#capabilities', '#projects', '#contact']
 
 export default function Header({ scrollRef }) {
   const [isCompact, setIsCompact] = useState(false)
