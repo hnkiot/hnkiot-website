@@ -2,13 +2,20 @@ import WhatsAppIcon from '../components/WhatsAppIcon'
 
 const socials = [
   ['GitHub', 'https://github.com/hnkiot'],
-  ['LinkedIn', 'https://www.linkedin.com/in/hnk-iot-solutions/'],
+  ['LinkedIn', 'https://www.linkedin.com/company/hnk-iot-solutions/'],
+  ['LinkedIn Profile', 'https://www.linkedin.com/in/hnk-iot-solutions/'],
   ['Instagram', 'https://www.instagram.com/hnkiotsolutions/'],
   ['X', 'https://x.com/HnkIotSolutions'],
   ['Facebook', 'https://www.facebook.com/HnkIoTSolutions'],
   ['YouTube', 'https://www.youtube.com/@HNKIoTSolutions'],
   ['TikTok', 'https://www.tiktok.com/@hnkiot'],
   ['Pinterest', 'https://www.pinterest.com/HNKIoTSolutions'],
+  ['Bluesky', 'https://bsky.app/profile/hnkiot.bsky.social'],
+  ['Tumblr', 'https://hnkiotsolutions.tumblr.com'],
+  ['Medium', 'https://medium.com/@hnkiot'],
+  ['Threads', 'https://www.threads.com/@hnkiotsolutions'],
+  ['Snapchat', 'https://www.snapchat.com/add/hnk-iot'],
+  ['Google', 'https://share.google/D01cdCEDmTfWC9dmi'],
 ]
 
 export default function Footer() {
