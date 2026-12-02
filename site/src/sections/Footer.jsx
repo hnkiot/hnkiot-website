@@ -12,6 +12,7 @@ const socials = [
   ['Pinterest', 'https://www.pinterest.com/HNKIoTSolutions'],
   ['Bluesky', 'https://bsky.app/profile/hnkiot.bsky.social'],
   ['Tumblr', 'https://hnkiotsolutions.tumblr.com'],
+  ['Discord', 'https://discord.gg/WJFJBuxj3'],
   ['Medium', 'https://medium.com/@hnkiot'],
   ['Threads', 'https://www.threads.com/@hnkiotsolutions'],
   ['Snapchat', 'https://www.snapchat.com/add/hnk-iot'],
